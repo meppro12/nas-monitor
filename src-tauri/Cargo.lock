@@ -2023,7 +2023,7 @@ dependencies = [
 name = "nas-monitor"
 version = "4.5.1"
 dependencies = [
- "base64 0.22.1",
+ "base64 0.23.1",
  "chrono",
  "futures-util",
  "keyring",
@@ -2036,7 +2036,7 @@ dependencies = [
  "tauri-plugin-notification",
  "tauri-plugin-single-instance",
  "tauri-plugin-store",
- "tauri-winrt-notification",
+ "tauri-winrt-notification 0.9.0",
  "tokio",
 ]
 
@@ -2098,7 +2098,7 @@ dependencies = [
  "log",
  "mac-notification-sys",
  "serde",
- "tauri-winrt-notification",
+ "tauri-winrt-notification 0.8.1",
  "zbus 6.11.1",
 ]
 
@@ -3768,6 +3768,17 @@ name = "tauri-winrt-notification"
 version = "0.8.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f37a6c354fd28fc9e322ed9bd47e3959576dad28c9d58ea1cf888cce1c7ccb36"
+dependencies = [
+ "thiserror 2.0.28",
+ "windows",
+ "windows-version",
+]
+
+[[package]]
+name = "tauri-winrt-notification"
+version = "0.9.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "8f01786b66918c193611fdfd1c75e665cdd36e3eb081bc31a8820466c2562d16"
 dependencies = [
  "thiserror 2.0.28",
  "windows",
