@@ -63,7 +63,7 @@ jobs:
           merge-multiple: true
       - run: sha256sum -- * > SHA256SUMS.txt
         working-directory: files
-      - uses: actions/attest-build-provenance@v2
+      - uses: actions/attest-build-provenance@v4
         with:
           subject-path: "files/*"
       - run: gh release create "$GITHUB_REF_NAME" files/* --draft --prerelease --title "NAS Monitor ${GITHUB_REF_NAME#v} (test version)" --notes-file .github/release.md
