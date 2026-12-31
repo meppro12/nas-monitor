@@ -73,11 +73,10 @@ Every step with its command: **[Install guide](docs/INSTALL.md)**.
 | `agent` | NAS Agent: Rust |
 | `tests` | Tests of the window and of the setup |
 
-Build the app on Windows with Rust:
+Build the app on Windows with Rust and Node.js:
 
 ```
-cargo install tauri-cli --version "^2" --locked
-cargo tauri build
+npx @tauri-apps/cli@2.13.0 build
 ```
 
 Test it:
