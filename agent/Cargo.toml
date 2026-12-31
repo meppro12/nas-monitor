@@ -1,0 +1,20 @@
+[package]
+name = "nas-agent"
+version = "3.3.0"
+description = "NAS Agent: the small service on a TrueNAS or Linux server behind NAS Monitor"
+authors = ["Mohamed El Kharraz"]
+license = "MIT"
+repository = "https://github.com/meppro12/nas-monitor"
+edition = "2021"
+
+[dependencies]
+serde_json = "1"
+fancy-regex = "0.14"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+libc = "0.2"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
+panic = "unwind"

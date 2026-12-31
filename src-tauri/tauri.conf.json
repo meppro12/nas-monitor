@@ -1,0 +1,67 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "NAS Monitor",
+  "version": "4.5.1",
+  "identifier": "com.elkharraz.nasmonitor",
+  "build": {
+    "frontendDist": "../ui"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "NAS Monitor",
+        "width": 1440,
+        "height": 900,
+        "minWidth": 1024,
+        "minHeight": 680,
+        "decorations": false,
+        "visible": false,
+        "center": true
+      },
+      {
+        "label": "panel",
+        "title": "NAS Monitor quick view",
+        "width": 380,
+        "height": 560,
+        "decorations": false,
+        "resizable": false,
+        "maximizable": false,
+        "minimizable": false,
+        "visible": false,
+        "skipTaskbar": true,
+        "alwaysOnTop": true,
+        "shadow": true,
+        "focus": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src ipc: http://ipc.localhost; base-uri 'none'; form-action 'none'; object-src 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "publisher": "Mohamed El Kharraz",
+    "homepage": "https://github.com/meppro12/nas-monitor",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 Mohamed El Kharraz",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "installerIcon": "icons/icon.ico",
+        "headerImage": "icons/installer-head.bmp",
+        "sidebarImage": "icons/installer-side.bmp",
+        "template": "windows/installer.nsi"
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+[package]
+name = "nas-monitor"
+version = "4.5.1"
+description = "NAS Monitor: health, storage, containers and fixes for a TrueNAS or Linux server, on the Windows desktop"
+authors = ["Mohamed El Kharraz"]
+license = "MIT"
+repository = "https://github.com/meppro12/nas-monitor"
+edition = "2021"
+rust-version = "1.77"
+
+[lib]
+name = "nas_monitor_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+tauri-plugin-notification = "2"
+tauri-plugin-store = "2"
+tauri-plugin-autostart = "2"
+tauri-plugin-single-instance = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", default-features = false, features = ["json", "stream", "rustls-tls"] }
+futures-util = "0.3"
+tokio = { version = "1", features = ["time", "sync", "macros"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+base64 = "0.22"
+
+[target.'cfg(windows)'.dependencies]
+tauri-winrt-notification = "0.8"
+keyring = { version = "3", features = ["windows-native"] }
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true

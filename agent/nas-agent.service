@@ -1,0 +1,12 @@
+[Unit]
+Description=NAS Agent
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+ExecStart=/opt/nas-agent/nas-agent
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

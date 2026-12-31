@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security weakness
+    url: https://github.com/meppro12/nas-monitor/security/advisories/new
+    about: Report it in private, not in an open issue.

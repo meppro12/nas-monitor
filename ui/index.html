@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NAS Monitor</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="extra.css">
+<link rel="stylesheet" href="design.css">
+</head>
+<body>
+<div class="titlebar" data-tauri-drag-region>
+  <img src="brand.png" width="16" height="16" alt="">
+  <span data-tauri-drag-region>NAS Monitor</span>
+  <span class="fill" data-tauri-drag-region></span>
+  <button class="tbb" id="wSmall" type="button" data-ui="small" title="Small window, or back" aria-label="Small window, or back"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M12.5 12.5h5v3.5h-5z"/></svg></button>
+  <button class="tbb" id="wTray" type="button" title="Send to tray now" aria-label="Send to tray now"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3v10"/><path d="m8 9 4 4 4-4"/><path d="M4 15v4h16v-4"/></svg></button>
+  <button class="tbb" id="wMin" type="button" title="Minimize to taskbar" aria-label="Minimize to taskbar"><svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M0 5h10" stroke="currentColor"/></svg></button>
+  <button class="tbb" id="wMax" type="button" title="Maximize or restore" aria-label="Maximize or restore"><svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><rect x=".5" y=".5" width="9" height="9" fill="none" stroke="currentColor"/></svg></button>
+  <button class="tbb close" id="wClose" type="button" title="Hide to tray" aria-label="Hide to tray"><svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M0 0l10 10M10 0 0 10" stroke="currentColor"/></svg></button>
+</div>
+<div class="app">
+  <aside class="side" id="side"></aside>
+  <section class="main">
+    <header class="head" id="head"></header>
+    <div class="view on" id="main"></div>
+  </section>
+</div>
+<div id="layer"></div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<div class="errline" id="errLine" role="alert" hidden></div>
+<script src="names.js"></script>
+<script src="kit.js"></script>
+<script src="live.js"></script><script src="widgets.js"></script><script src="pages.js"></script>
+<script src="plus.js"></script>
+<script src="watch.js"></script>
+<script src="motion.js"></script>
+<script src="interact.js"></script>
+<script src="follow.js"></script>
+<script src="guard.js"></script>
+<script src="own.js"></script><script src="shell.js"></script>
+<script src="mimic.js"></script>
+<script src="gallery.js"></script><script src="dashboard.js"></script>
+<script src="containers.js"></script>
+<script src="drawer.js"></script>
+<script src="remove.js"></script>
+<script src="updates.js"></script>
+<script src="storage.js"></script>
+<script src="log.js"></script>
+<script src="cleanup.js"></script>
+<script src="issues.js"></script>
+<script src="network.js"></script>
+<script src="jobs.js"></script>
+<script src="laptop.js"></script>
+<script src="settings.js"></script>
+<script src="customize.js"></script>
+<script src="editmode.js"></script>
+<script src="quick.js"></script>
+<script src="boot.js"></script>
+</body>
+</html>

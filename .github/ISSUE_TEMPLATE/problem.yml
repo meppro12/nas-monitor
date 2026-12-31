@@ -1,0 +1,37 @@
+name: Something does not work
+description: Report a fault in the app or the agent
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Please look at the [Help page](https://github.com/meppro12/nas-monitor/blob/main/docs/HELP.md) first. Never paste your access code, and hide addresses and names in pictures."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be repeated?
+      placeholder: "1. Open Storage  2. ..."
+  - type: input
+    id: app
+    attributes:
+      label: Version of the app
+      description: It is under the name, top left
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Version of the agent
+      description: "On the server: nas-agent --version"
+  - type: input
+    id: systems
+    attributes:
+      label: Windows version and server system
+      placeholder: Windows 11, TrueNAS SCALE 25.10
+    validations:
+      required: true
