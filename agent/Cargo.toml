@@ -9,7 +9,7 @@ edition = "2021"
 
 [dependencies]
 serde_json = "1"
-fancy-regex = "0.14"
+fancy-regex = "0.22"
 chrono = { version = "0.4", default-features = false, features = ["clock"] }
 libc = "0.2"
 
