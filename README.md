@@ -64,6 +64,10 @@ Every step with its command: **[Install guide](docs/INSTALL.md)**.
 - The agent runs as root and does only the actions on its list. Whoever has the access code can use them: keep it private.
 - More: [SECURITY.md](SECURITY.md), [PRIVACY.md](PRIVACY.md), [CODE_SIGNING.md](CODE_SIGNING.md).
 
+## Code signing
+
+The setup is not signed with a public certificate yet. The project is applying to the [SignPath Foundation](https://signpath.org), which signs open source software free of charge. Once it is accepted: free code signing provided by SignPath.io, certificate by SignPath Foundation. The policy is in [CODE_SIGNING.md](CODE_SIGNING.md).
+
 ## For developers
 
 | Folder | What is in it |
