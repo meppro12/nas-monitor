@@ -315,7 +315,8 @@ pub fn parse_watchdog(t: &str) -> Value {
     let lines: Vec<&str> = t.lines().collect();
     for l in lines.iter().rev().take(400).rev() {
         if let Ok(Some(c)) = r.captures(l) {
-            o.insert(c[3].to_string(), json!({ "time": format!("{} UTC", &c[1]), "ok": c[2].trim() == "OK", "text": c[4].replace(" (not pushed)", "") }));
+            let g = |i: usize| c.get(i).map(|m| m.as_str()).unwrap_or("");
+            o.insert(g(3).to_string(), json!({ "time": format!("{} UTC", g(1)), "ok": g(2).trim() == "OK", "text": g(4).replace(" (not pushed)", "") }));
         }
     }
     Value::Object(o)

@@ -229,6 +229,7 @@ DINish, copyright 2021 The DINish Project Authors, SIL Open Font License 1.1. Th
 | [tauri-utils](https://github.com/tauri-apps/tauri) | 2.11.1 | Apache-2.0 OR MIT |
 | [tauri-winres](https://github.com/tauri-apps/winres) | 0.3.7 | MIT |
 | [tauri-winrt-notification](https://github.com/tauri-apps/winrt-notification) | 0.8.1 | MIT OR Apache-2.0 |
+| [tauri-winrt-notification](https://github.com/tauri-apps/winrt-notification) | 0.9.0 | MIT OR Apache-2.0 |
 | [tendril](https://github.com/servo/html5ever) | 0.5.1 | MIT OR Apache-2.0 |
 | [thiserror](https://github.com/dtolnay/thiserror) | 2.0.28 | MIT OR Apache-2.0 |
 | [thiserror-impl](https://github.com/dtolnay/thiserror) | 2.0.28 | MIT OR Apache-2.0 |
@@ -319,7 +320,7 @@ DINish, copyright 2021 The DINish Project Authors, SIL Open Font License 1.1. Th
 | [bit-set](https://github.com/contain-rs/bit-set) | 0.8.0 | Apache-2.0 OR MIT |
 | [bit-vec](https://github.com/contain-rs/bit-vec) | 0.8.0 | Apache-2.0 OR MIT |
 | [chrono](https://github.com/chronotope/chrono) | 0.4.46 | MIT OR Apache-2.0 |
-| [fancy-regex](https://github.com/fancy-regex/fancy-regex) | 0.14.0 | MIT |
+| [fancy-regex](https://github.com/fancy-regex/fancy-regex) | 0.22.0 | MIT |
 | [iana-time-zone](https://github.com/strawlab/iana-time-zone) | 0.1.65 | MIT OR Apache-2.0 |
 | [itoa](https://github.com/dtolnay/itoa) | 1.0.19 | MIT OR Apache-2.0 |
 | [libc](https://github.com/rust-lang/libc) | 0.2.192 | MIT OR Apache-2.0 |

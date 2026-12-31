@@ -1,5 +1,8 @@
 # Changes
 
+## Next version
+- Packages updated in the app and the agent.
+
 ## App 4.5.1
 - Packages with known weaknesses updated.
 - The access code goes only to the address you typed: no redirects, no proxy.
